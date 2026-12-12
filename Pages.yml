@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>24 LEGAL | We Protect Your Interest | Adv. Disha Vardhan, Mumbai</title>
+    <meta name="description" content="24 Legal is a modern boutique law firm in Mumbai founded by Adv. Disha Vardhan, specializing in Intellectual Property Rights (IPR), AI & Copyright Law, Corporate POSH Governance, Service & Institutional Law, and Corporate Advisory.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        obsidian: { 950: '#070B14', 900: '#0A101D', 800: '#11192B', 700: '#19243D', 600: '#243354' },
+                        gold: { 200: '#F0DFB8', 300: '#DFC080', 400: '#C6A15B', 500: '#B08A44', 600: '#8F6D31' },
+                        ivory: { 50: '#FDFCF9', 100: '#F9F7F2', 200: '#F1EDE3', 300: '#E5DEC9' },
+                        ink: { 900: '#0A101D', 700: '#2C3444', 500: '#556072' }
+                    },
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif']
+                    },
+                    boxShadow: {
+                        'luxury': '0 24px 60px -15px rgba(10, 16, 29, 0.14)',
+                        'gold-soft': '0 12px 36px -8px rgba(198, 161, 91, 0.28)',
+                        'portrait': '0 30px 70px -20px rgba(10, 16, 29, 0.35)'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .hairline-gold { border: 1px solid rgba(198, 161, 91, 0.22); }
+        .hairline-gold-strong { border: 1px solid rgba(198, 161, 91, 0.45); }
+        .bg-arch-lines {
+            background-size: 64px 64px;
+            background-image:
+                linear-gradient(to right, rgba(198, 161, 91, 0.055) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(198, 161, 91, 0.055) 1px, transparent 1px);
+        }
+        @keyframes slowSheen {
+            0%, 100% { transform: translate(0, 0) scale(1); opacity: 0.14; }
+            50% { transform: translate(-20px, 15px) scale(1.08); opacity: 0.22; }
+        }
+        .animate-sheen { animation: slowSheen 12s ease-in-out infinite; }
+        .glass-obsidian {
+            background: rgba(17, 25, 43, 0.68);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(198, 161, 91, 0.22);
+        }
+        .nav-scrolled {
+            background: rgba(10, 16, 29, 0.94);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border-bottom: 1px solid rgba(198, 161, 91, 0.22);
+            box-shadow: 0 10px 35px -10px rgba(0, 0, 0, 0.45);
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(26px);
+            transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1), transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+        .track-btn[aria-selected="true"] {
+            background-color: #0A101D;
+            color: #F9F7F2;
+            border-color: #C6A15B;
+            box-shadow: 0 12px 30px -10px rgba(10, 16, 29, 0.3);
+        }
+        ::-webkit-scrollbar { width: 7px; }
+        ::-webkit-scrollbar-track { background: #0A101D; }
+        ::-webkit-scrollbar-thumb { background: #C6A15B; border-radius: 4px; }
+    </style>
+</head>
+<body class="bg-ivory-100 text-ink-700 font-sans antialiased selection:bg-gold-400/25 selection:text-obsidian-900 overflow-x-hidden">
+
+    <!-- ==================== BAR COUNCIL OF INDIA (BCI) DISCLAIMER GATE ==================== -->
+    <div id="bci-gate" class="fixed inset-0 z-[100] hidden items-center justify-center p-4 sm:p-6 bg-obsidian-950/90 backdrop-blur-md">
+        <div class="bg-obsidian-900 text-ivory-100 max-w-xl w-full rounded-2xl p-7 sm:p-10 hairline-gold-strong shadow-2xl relative overflow-hidden">
+            <div class="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-transparent via-gold-400 to-transparent"></div>
+            <div class="flex flex-col items-center text-center mb-6">
+                <div class="flex items-baseline gap-2">
+                    <span class="font-serif text-3xl font-bold tracking-wider text-white">24</span>
+                    <span class="font-sans text-lg font-semibold tracking-[0.26em] text-white">LEGAL</span>
+                </div>
+                <span class="text-[9px] tracking-[0.3em] uppercase text-gold-300 border-t border-gold-400/50 pt-1 mt-1">We Protect Your Interest</span>
+            </div>
+            <div class="text-center mb-5">
+                <span class="text-[10px] font-semibold uppercase tracking-[0.25em] text-gold-400">Regulatory Notice</span>
+                <h2 id="cms-bci-title" class="font-serif text-2xl sm:text-3xl font-semibold text-white mt-1">Bar Council of India Disclaimer</h2>
+            </div>
+            <div class="text-xs sm:text-sm text-slate-300 leading-relaxed space-y-3 mb-7 border-y border-gold-400/20 py-5">
+                <p id="cms-bci-intro">As per the rules of the Bar Council of India, advocates and law firms are not permitted to solicit work or advertise. By proceeding to access this website, you acknowledge and confirm that:</p>
+                <ul id="cms-bci-points" class="space-y-2 pl-4 list-disc text-slate-300/90"></ul>
+            </div>
+            <button id="cms-bci-btn" onclick="dismissBCIGate()" class="w-full py-3.5 px-6 rounded-xl bg-gradient-to-r from-gold-500 via-gold-400 to-gold-300 text-obsidian-950 font-semibold text-sm tracking-wide hover:brightness-105 transition-all shadow-gold-soft active:scale-[0.99]">
+                I Acknowledge &amp; Enter
+            </button>
+        </div>
+    </div>
+
+    <!-- ==================== 1. STICKY LUXURY NAVIGATION BAR ==================== -->
+    <header id="navbar" class="fixed top-0 inset-x-0 z-50 transition-all duration-500 bg-obsidian-900/75 backdrop-blur-md border-b border-gold-400/15">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20 lg:h-24">
+                <a href="#top" class="flex flex-col group focus:outline-none">
+                    <div class="flex items-baseline gap-1.5">
+                        <span class="font-serif text-2xl sm:text-3xl font-bold tracking-wider text-white group-hover:text-gold-300 transition-colors">24</span>
+                        <span class="font-sans text-base sm:text-xl font-semibold tracking-[0.26em] text-white">LEGAL</span>
+                    </div>
+                    <div class="bg-gold-400/90 px-1.5 py-0.5 mt-0.5 rounded-[2px]">
+                        <span class="block text-[7.5px] sm:text-[8.5px] tracking-[0.24em] uppercase text-obsidian-950 font-bold leading-none text-center">We Protect Your Interest</span>
+                    </div>
+                </a>
+
+                <nav class="hidden lg:flex items-center gap-8 text-[13px] font-medium tracking-wide text-slate-200">
+                    <a href="#the-firm" class="hover:text-gold-300 transition-colors">The Firm</a>
+                    <a href="#founder" class="hover:text-gold-300 transition-colors">Founder</a>
+                    <a href="#practice-areas" class="hover:text-gold-300 transition-colors">Practice Areas</a>
+                    <a href="#ip-ai" class="hover:text-gold-300 transition-colors">IP &amp; AI Law</a>
+                    <a href="#engagements" class="hover:text-gold-300 transition-colors">Engagements</a>
+                    <a href="#contact" class="hover:text-gold-300 transition-colors">Contact</a>
+                </nav>
+
+                <div class="flex items-center gap-3">
+                    <button onclick="openConsultModal()" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-gradient-to-r from-gold-500 to-gold-300 text-obsidian-950 font-semibold text-xs sm:text-sm tracking-wide shadow-gold-soft hover:brightness-105 transition-all active:scale-95">
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                        <span>Book Consultation</span>
+                    </button>
+                    <button id="mobile-menu-btn" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-lg text-ivory-100 hover:bg-white/10 hairline-gold transition-colors">
+                        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden lg:hidden bg-obsidian-950 border-t border-gold-400/20 px-5 pt-4 pb-6 space-y-1.5">
+            <a href="#the-firm" class="mobile-link block px-4 py-3 rounded-lg text-sm text-slate-200 hover:bg-white/5 hover:text-gold-300">The Firm</a>
+            <a href="#founder" class="mobile-link block px-4 py-3 rounded-lg text-sm text-slate-200 hover:bg-white/5 hover:text-gold-300">Founder</a>
+            <a href="#practice-areas" class="mobile-link block px-4 py-3 rounded-lg text-sm text-slate-200 hover:bg-white/5 hover:text-gold-300">Practice Areas</a>
+            <a href="#ip-ai" class="mobile-link block px-4 py-3 rounded-lg text-sm text-slate-200 hover:bg-white/5 hover:text-gold-300">IP &amp; AI Law</a>
+            <a href="#engagements" class="mobile-link block px-4 py-3 rounded-lg text-sm text-slate-200 hover:bg-white/5 hover:text-gold-300">Engagements</a>
+            <a href="#contact" class="mobile-link block px-4 py-3 rounded-lg text-sm text-slate-200 hover:bg-white/5 hover:text-gold-300">Contact</a>
+            <div class="pt-3">
+                <button onclick="openConsultModal(); toggleMobileMenu();" class="w-full py-3.5 rounded-lg bg-gradient-to-r from-gold-500 to-gold-300 text-obsidian-950 font-semibold text-sm">Book Consultation</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== 2. ARCHITECTURAL HERO SECTION ==================== -->
+    <section id="top" class="relative pt-32 pb-20 lg:pt-44 lg:pb-28 bg-obsidian-900 text-ivory-100 overflow-hidden">
+        <div class="absolute inset-0 bg-arch-lines pointer-events-none"></div>
+        <div class="absolute -top-24 right-0 w-[34rem] h-[34rem] bg-gold-400/15 rounded-full blur-[120px] animate-sheen pointer-events-none"></div>
+        <div class="absolute bottom-0 -left-24 w-96 h-96 bg-gold-500/10 rounded-full blur-[100px] pointer-events-none"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-4xl">
+                <div class="inline-flex items-center gap-3 mb-7">
+                    <span class="w-8 h-px bg-gold-400"></span>
+                    <span id="cms-hero-label" class="text-[11px] sm:text-xs font-semibold uppercase tracking-[0.26em] text-gold-300">Mumbai &bull; Pan India Legal Counsel</span>
+                </div>
+                <h1 id="cms-hero-headline" class="font-serif text-4xl sm:text-5xl lg:text-[4.35rem] font-medium leading-[1.06] tracking-tight text-white mb-7">
+                    Precision Legal Counsel for the Era of IP, AI &amp; Corporate Governance.
+                </h1>
+                <p id="cms-hero-subheadline" class="text-base sm:text-lg lg:text-[1.125rem] text-slate-300/90 leading-relaxed max-w-2xl mb-11 font-light">
+                    24 Legal is a modern boutique law firm founded by Adv. Disha Vardhan, delivering agile, commercially astute legal protection across Intellectual Property, AI &amp; Copyright Law, Corporate Advisory, POSH Governance, and Institutional Law.
+                </p>
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 mb-16 lg:mb-20">
+                    <button onclick="openConsultModal()" class="inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-xl bg-gradient-to-r from-gold-500 via-gold-400 to-gold-300 text-obsidian-950 font-semibold text-sm tracking-wide shadow-gold-soft hover:brightness-105 transition-all active:scale-[0.98]">
+                        <span>Schedule Private Consultation</span>
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                    </button>
+                    <a href="#founder" class="inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-xl bg-white/[0.03] hover:bg-white/[0.08] text-ivory-100 hairline-gold-strong font-medium text-sm tracking-wide transition-all">
+                        <span>Meet the Founder</span>
+                        <svg class="w-4 h-4 text-gold-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                    </a>
+                </div>
+            </div>
+            <div id="cms-hero-stats" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border-t border-gold-400/25 pt-8 gap-y-6 lg:gap-y-0 lg:divide-x lg:divide-gold-400/20"></div>
+        </div>
+    </section>
+
+    <!-- ==================== 3. DEDICATED FOUNDER SPOTLIGHT ==================== -->
+    <section id="founder" class="py-24 lg:py-32 bg-ivory-100 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+                <div class="lg:col-span-5 reveal">
+                    <div class="relative mx-auto max-w-md lg:max-w-none">
+                        <div class="absolute -inset-3 sm:-inset-4 rounded-2xl border border-gold-400/35 pointer-events-none"></div>
+                        <div class="absolute -bottom-3 -right-3 sm:-bottom-4 sm:-right-4 w-full h-full rounded-2xl border border-gold-400/50 pointer-events-none"></div>
+                        <div class="absolute -top-4 -left-4 w-5 h-5 border-t-2 border-l-2 border-gold-500 pointer-events-none"></div>
+                        <div class="absolute -bottom-4 -right-4 w-5 h-5 border-b-2 border-r-2 border-gold-500 pointer-events-none"></div>
+
+                        <div class="relative rounded-xl overflow-hidden bg-obsidian-900 shadow-portrait group aspect-[3/4]">
+                            <img id="cms-founder-photo" src="https://placehold.co/600x800/11192B/DFC080?text=Adv.+Disha+Vardhan%0AFounder+%26+Managing+Counsel" alt="Adv. Disha Vardhan" class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-[1.03]">
+                            <div class="absolute inset-x-0 bottom-0 h-36 bg-gradient-to-t from-obsidian-950/95 via-obsidian-950/60 to-transparent pointer-events-none"></div>
+                            <div class="absolute bottom-5 inset-x-5">
+                                <div class="border-l-2 border-gold-400 pl-3.5">
+                                    <div id="cms-founder-caption-name" class="font-serif text-xl sm:text-2xl font-semibold text-white leading-tight">Adv. Disha Vardhan</div>
+                                    <div id="cms-founder-caption-tag" class="text-[11px] uppercase tracking-[0.2em] text-gold-300 mt-0.5">Founder &amp; Managing Counsel</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 reveal">
+                    <div class="inline-flex items-center gap-3 mb-3">
+                        <span class="w-7 h-px bg-gold-500"></span>
+                        <span id="cms-founder-tag" class="text-[11px] font-semibold uppercase tracking-[0.24em] text-gold-600">Founder &amp; Managing Counsel</span>
+                    </div>
+                    <h2 id="cms-founder-name" class="font-serif text-4xl sm:text-5xl font-semibold text-obsidian-900 leading-tight mb-5">Adv. Disha Vardhan</h2>
+                    <blockquote id="cms-founder-quote" class="font-serif italic text-xl sm:text-2xl text-obsidian-800 leading-snug border-l-2 border-gold-400 pl-5 py-1 mb-6"></blockquote>
+                    <p id="cms-founder-bio1" class="text-sm sm:text-base text-ink-700 leading-relaxed mb-4"></p>
+                    <p id="cms-founder-bio2" class="text-sm sm:text-base text-ink-700 leading-relaxed mb-8"></p>
+                    <div id="cms-founder-credentials" class="grid sm:grid-cols-2 gap-4"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. INTERACTIVE CLIENT ADVISORY GATEWAY ==================== -->
+    <section id="the-firm" class="py-20 lg:py-28 bg-ivory-200/70 border-y border-gold-400/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12 reveal">
+                <span id="cms-adv-tag" class="text-[11px] font-semibold uppercase tracking-[0.24em] text-gold-600">Client Advisory Gateway</span>
+                <h2 id="cms-adv-title" class="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold text-obsidian-900 mt-2 mb-4">Tailored Legal Architecture</h2>
+                <p id="cms-adv-subtitle" class="text-sm sm:text-base text-ink-500"></p>
+            </div>
+
+            <div class="max-w-2xl mx-auto grid grid-cols-1 sm:grid-cols-2 gap-3 mb-10 reveal" role="tablist">
+                <button onclick="switchAdvisoryTrack('corporate')" id="track-btn-corporate" role="tab" aria-selected="true" class="track-btn px-6 py-4 rounded-xl text-xs sm:text-sm font-semibold tracking-wide hairline-gold bg-white text-obsidian-900 transition-all flex items-center justify-center gap-2.5">
+                    <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                    <span id="cms-adv-corp-btn">Corporates, Startups &amp; Digital</span>
+                </button>
+                <button onclick="switchAdvisoryTrack('institutional')" id="track-btn-institutional" role="tab" aria-selected="false" class="track-btn px-6 py-4 rounded-xl text-xs sm:text-sm font-semibold tracking-wide hairline-gold bg-white text-obsidian-900 transition-all flex items-center justify-center gap-2.5">
+                    <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                    <span id="cms-adv-inst-btn">Universities &amp; Governance</span>
+                </button>
+            </div>
+
+            <div id="advisory-track-panel" class="max-w-5xl mx-auto bg-white rounded-2xl p-7 sm:p-10 hairline-gold shadow-luxury transition-opacity duration-300 reveal"></div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. COMPREHENSIVE PRACTICE AREAS ==================== -->
+    <section id="practice-areas" class="py-24 lg:py-32 bg-ivory-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-16 reveal">
+                <div class="max-w-2xl">
+                    <div class="inline-flex items-center gap-3 mb-3">
+                        <span class="w-7 h-px bg-gold-500"></span>
+                        <span id="cms-prac-tag" class="text-[11px] font-semibold uppercase tracking-[0.24em] text-gold-600">Practice Areas</span>
+                    </div>
+                    <h2 id="cms-prac-title" class="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold text-obsidian-900 leading-tight">Comprehensive Legal Capabilities</h2>
+                </div>
+                <p id="cms-prac-subtitle" class="text-sm sm:text-base text-ink-500 max-w-md leading-relaxed"></p>
+            </div>
+
+            <div id="ip-ai" class="grid lg:grid-cols-12 gap-7 mb-7 reveal">
+                <div id="cms-prac-flagship" class="lg:col-span-7 bg-obsidian-900 text-ivory-100 rounded-2xl p-8 sm:p-10 hairline-gold-strong relative overflow-hidden flex flex-col justify-between"></div>
+                <div id="cms-prac-matrix" class="lg:col-span-5 bg-white rounded-2xl p-8 hairline-gold shadow-luxury flex flex-col justify-between"></div>
+            </div>
+
+            <div id="cms-prac-cards" class="grid lg:grid-cols-3 gap-7 reveal"></div>
+        </div>
+    </section>
+
+    <!-- ==================== 6. NOTABLE ENGAGEMENTS & THE 24 LEGAL ADVANTAGE ==================== -->
+    <section id="engagements" class="py-24 lg:py-32 bg-obsidian-900 text-ivory-100 relative overflow-hidden">
+        <div class="absolute inset-0 bg-arch-lines pointer-events-none"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-20 reveal">
+                <div class="inline-flex items-center gap-3 mb-3">
+                    <span class="w-7 h-px bg-gold-400"></span>
+                    <span id="cms-eng-tag" class="text-[11px] font-semibold uppercase tracking-[0.24em] text-gold-300">Notable Engagements</span>
+                </div>
+                <h2 id="cms-eng-title" class="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold text-white mb-12">Trusted Counsel Across Institutions &amp; Industry</h2>
+                <div id="cms-eng-items" class="grid md:grid-cols-3 gap-6"></div>
+            </div>
+
+            <div class="h-px bg-gradient-to-r from-transparent via-gold-400/35 to-transparent mb-20"></div>
+
+            <div class="reveal">
+                <div class="text-center max-w-2xl mx-auto mb-12">
+                    <span id="cms-advg-tag" class="text-[11px] font-semibold uppercase tracking-[0.24em] text-gold-300">The 24 Legal Advantage</span>
+                    <h2 id="cms-advg-title" class="font-serif text-3xl sm:text-4xl font-semibold text-white mt-2">Why Clients Choose 24 Legal</h2>
+                </div>
+                <div id="cms-advg-items" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 7. CONTACT & CONSULTATION ==================== -->
+    <section id="contact" class="py-24 lg:py-32 bg-ivory-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12">
+                <div class="lg:col-span-5 reveal space-y-6">
+                    <div>
+                        <div class="inline-flex items-center gap-3 mb-3">
+                            <span class="w-7 h-px bg-gold-500"></span>
+                            <span id="cms-contact-tag" class="text-[11px] font-semibold uppercase tracking-[0.24em] text-gold-600">Chambers &amp; Contact</span>
+                        </div>
+                        <h2 id="cms-contact-title" class="font-serif text-3xl sm:text-4xl font-semibold text-obsidian-900 mb-3">Let's Protect Your Interest.</h2>
+                        <p id="cms-contact-subtitle" class="text-sm text-ink-500 leading-relaxed"></p>
+                    </div>
+
+                    <div class="bg-obsidian-900 text-ivory-100 rounded-2xl p-7 hairline-gold-strong space-y-5">
+                        <div>
+                            <div id="cms-office-label" class="text-[10px] font-semibold uppercase tracking-[0.22em] text-gold-300 mb-1.5">24 Legal | Mumbai Chambers</div>
+                            <p id="cms-office-address" class="text-sm text-slate-200 leading-relaxed"></p>
+                        </div>
+                        <div class="h-px bg-gold-400/20"></div>
+                        <div>
+                            <div class="text-[10px] font-semibold uppercase tracking-[0.22em] text-gold-300 mb-1.5">Electronic Mail</div>
+                            <div class="flex flex-col gap-1 text-sm text-slate-200">
+                                <a id="cms-email-1" href="mailto:dishaa@24legal.in" class="hover:text-gold-300 transition-colors">dishaa@24legal.in</a>
+                                <a id="cms-email-2" href="mailto:dishaa0304@gmail.com" class="hover:text-gold-300 transition-colors">dishaa0304@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="h-px bg-gold-400/20"></div>
+                        <div>
+                            <div class="text-[10px] font-semibold uppercase tracking-[0.22em] text-gold-300 mb-2">Direct Telephone &amp; WhatsApp</div>
+                            <div class="flex flex-wrap items-center gap-3">
+                                <a id="cms-phone" href="tel:+919869552306" class="text-base font-semibold text-white hover:text-gold-300 transition-colors">+91 98695 52306</a>
+                                <a id="cms-whatsapp" href="https://wa.me/919869552306" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-medium hover:bg-emerald-500/30 transition-colors">
+                                    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                                    <span>WhatsApp</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 reveal">
+                    <div class="bg-white rounded-2xl p-7 sm:p-10 hairline-gold shadow-luxury">
+                        <h3 id="cms-form-title" class="font-serif text-3xl font-semibold text-obsidian-900 mb-2">Private Consultation Inquiry</h3>
+                        <p id="cms-form-subtitle" class="text-sm text-ink-500 mb-8">All inquiries are treated with strict professional confidentiality.</p>
+
+                        <form id="contact-form" class="space-y-5" novalidate>
+                            <div class="grid sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="c-name" class="block text-[11px] font-semibold uppercase tracking-[0.16em] text-obsidian-900 mb-1.5">Full Name *</label>
+                                    <input type="text" id="c-name" required placeholder="e.g., Ananya Deshmukh" class="w-full px-4 py-3 rounded-xl bg-ivory-50 border border-obsidian-900/15 text-sm focus:outline-none focus:border-gold-400 focus:ring-2 focus:ring-gold-400/20">
+                                </div>
+                                <div>
+                                    <label for="c-org" class="block text-[11px] font-semibold uppercase tracking-[0.16em] text-obsidian-900 mb-1.5">Organization / Institution</label>
+                                    <input type="text" id="c-org" placeholder="Company, Startup, or University" class="w-full px-4 py-3 rounded-xl bg-ivory-50 border border-obsidian-900/15 text-sm focus:outline-none focus:border-gold-400 focus:ring-2 focus:ring-gold-400/20">
+                                </div>
+                            </div>
+                            <div class="grid sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="c-email" class="block text-[11px] font-semibold uppercase tracking-[0.16em] text-obsidian-900 mb-1.5">Email Address *</label>
+                                    <input type="email" id="c-email" required placeholder="name@organization.com" class="w-full px-4 py-3 rounded-xl bg-ivory-50 border border-obsidian-900/15 text-sm focus:outline-none focus:border-gold-400 focus:ring-2 focus:ring-gold-400/20">
+                                </div>
+                                <div>
+                                    <label for="c-phone" class="block text-[11px] font-semibold uppercase tracking-[0.16em] text-obsidian-900 mb-1.5">Phone / WhatsApp *</label>
+                                    <input type="tel" id="c-phone" required placeholder="+91 98XXX XXXXX" class="w-full px-4 py-3 rounded-xl bg-ivory-50 border border-obsidian-900/15 text-sm focus:outline-none focus:border-gold-400 focus:ring-2 focus:ring-gold-400/20">
+                                </div>
+                            </div>
+                            <div>
+                                <label for="c-practice" class="block text-[11px] font-semibold uppercase tracking-[0.16em] text-obsidian-900 mb-1.5">Practice Area *</label>
+                                <select id="c-practice" required class="w-full px-4 py-3 rounded-xl bg-ivory-50 border border-obsidian-900/15 text-sm focus:outline-none focus:border-gold-400 focus:ring-2 focus:ring-gold-400/20">
+                                    <option value="IPR & Portfolio Management">Intellectual Property Rights (IPR)</option>
+                                    <option value="AI & Copyright Law">AI &amp; Copyright Law Advisory</option>
+                                    <option value="POSH Committee & Compliance">POSH Committee &amp; Workplace Governance</option>
+                                    <option value="Service & Institutional Law">Service &amp; Institutional Law</option>
+                                    <option value="Business & Corporate Advisory">Business, Corporate &amp; Testamentary Advisory</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="c-summary" class="block text-[11px] font-semibold uppercase tracking-[0.16em] text-obsidian-900 mb-1.5">Brief Matter Summary *</label>
+                                <textarea id="c-summary" rows="4" required placeholder="Please outline your legal requirement..." class="w-full px-4 py-3 rounded-xl bg-ivory-50 border border-obsidian-900/15 text-sm focus:outline-none focus:border-gold-400 focus:ring-2 focus:ring-gold-400/20 resize-none"></textarea>
+                            </div>
+                            <div id="contact-error" class="hidden text-xs text-red-700 bg-red-50 border border-red-200 rounded-lg px-4 py-2.5"></div>
+                            <button type="submit" class="w-full py-4 rounded-xl bg-obsidian-900 hover:bg-obsidian-800 text-ivory-100 font-semibold text-sm tracking-wide shadow-lg transition-all flex items-center justify-center gap-2.5 active:scale-[0.99]">
+                                <span>Submit Private Inquiry</span>
+                                <svg class="w-4 h-4 text-gold-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 8. LUXURY FOOTER ==================== -->
+    <footer class="bg-obsidian-950 text-slate-400 pt-16 pb-10 border-t border-gold-400/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+                <div class="md:col-span-5">
+                    <div class="inline-flex flex-col mb-4">
+                        <div class="flex items-baseline gap-1.5">
+                            <span class="font-serif text-3xl font-bold tracking-wider text-white">24</span>
+                            <span class="font-sans text-lg font-semibold tracking-[0.26em] text-white">LEGAL</span>
+                        </div>
+                        <span class="text-[9px] tracking-[0.28em] uppercase text-gold-300 border-t border-gold-400/40 pt-1 mt-1">We Protect Your Interest</span>
+                    </div>
+                    <p id="cms-footer-about" class="text-xs sm:text-sm text-slate-400 leading-relaxed max-w-sm"></p>
+                </div>
+                <div class="md:col-span-3">
+                    <h4 class="text-[11px] font-semibold uppercase tracking-[0.22em] text-gold-300 mb-4">Quick Links</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#the-firm" class="hover:text-white transition-colors">The Firm</a></li>
+                        <li><a href="#founder" class="hover:text-white transition-colors">Founder</a></li>
+                        <li><a href="#practice-areas" class="hover:text-white transition-colors">Practice Areas</a></li>
+                        <li><a href="#engagements" class="hover:text-white transition-colors">Engagements</a></li>
+                        <li><a href="#contact" class="hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="md:col-span-4">
+                    <h4 class="text-[11px] font-semibold uppercase tracking-[0.22em] text-gold-300 mb-4">Bar Council Compliance</h4>
+                    <p id="cms-footer-compliance" class="text-xs text-slate-400 leading-relaxed"></p>
+                </div>
+            </div>
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+                <div>&copy; <span id="year"></span> 24 LEGAL. All Rights Reserved.</div>
+                <div id="cms-footer-location"></div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== QUICK CONSULTATION MODAL ==================== -->
+    <div id="consult-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-obsidian-950/85 backdrop-blur-sm">
+        <div class="bg-white rounded-2xl max-w-lg w-full p-7 sm:p-9 shadow-2xl hairline-gold-strong relative">
+            <button onclick="closeConsultModal()" aria-label="Close modal" class="absolute top-5 right-5 p-2 rounded-full text-ink-500 hover:bg-ivory-200 hover:text-obsidian-900 transition-colors">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+            <span class="text-[10px] font-semibold uppercase tracking-[0.22em] text-gold-600">24 Legal Chambers</span>
+            <h3 class="font-serif text-3xl font-semibold text-obsidian-900 mt-1 mb-2">Book a Private Consultation</h3>
+            <p class="text-xs sm:text-sm text-ink-500 mb-6">Share your coordinates and our team will confirm your appointment with Adv. Disha Vardhan.</p>
+            <form id="modal-form" class="space-y-4">
+                <input type="text" required placeholder="Your Full Name *" class="w-full px-4 py-3 rounded-xl bg-ivory-50 border border-obsidian-900/15 text-sm focus:outline-none focus:border-gold-400">
+                <div class="grid sm:grid-cols-2 gap-3">
+                    <input type="email" required placeholder="Email Address *" class="w-full px-4 py-3 rounded-xl bg-ivory-50 border border-obsidian-900/15 text-sm focus:outline-none focus:border-gold-400">
+                    <input type="tel" required placeholder="Phone / WhatsApp *" class="w-full px-4 py-3 rounded-xl bg-ivory-50 border border-obsidian-900/15 text-sm focus:outline-none focus:border-gold-400">
+                </div>
+                <input type="text" id="modal-topic" placeholder="Practice Area / Matter Topic" class="w-full px-4 py-3 rounded-xl bg-ivory-50 border border-obsidian-900/15 text-sm focus:outline-none focus:border-gold-400">
+                <button type="submit" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-gold-500 to-gold-300 text-obsidian-950 font-semibold text-sm shadow-gold-soft hover:brightness-105 transition-all">Confirm Appointment Request</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ==================== CONFIRMATION TOAST ==================== -->
+    <div id="toast" class="fixed bottom-6 right-6 z-50 hidden max-w-sm bg-obsidian-900 text-ivory-100 hairline-gold-strong rounded-xl p-4 shadow-2xl flex items-start gap-3">
+        <div class="p-1.5 rounded-full bg-gold-400/20 text-gold-300 shrink-0 mt-0.5">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <div>
+            <div class="text-sm font-semibold text-white">Inquiry Received</div>
+            <p class="text-xs text-slate-300 mt-0.5">Thank you. 24 Legal chambers will respond shortly.</p>
+        </div>
+    </div>
+
+    <!-- ==================== APPLICATION & CMS LOADER LOGIC ==================== -->
+    <script>
+        let advisoryTracks = {};
+
+        async function loadSiteContent() {
+            try {
+                const res = await fetch(`./content.json?v=${Date.now()}`);
+                const c = await res.json();
+
+                // 1. BCI Disclaimer
+                document.getElementById('cms-bci-title').textContent = c.bci.title;
+                document.getElementById('cms-bci-intro').textContent = c.bci.intro;
+                document.getElementById('cms-bci-btn').textContent = c.bci.button;
+                document.getElementById('cms-bci-points').innerHTML = c.bci.points.map(p => `<li>${p}</li>`).join('');
+
+                // 2. Hero
+                document.getElementById('cms-hero-label').textContent = c.hero.label;
+                document.getElementById('cms-hero-headline').textContent = c.hero.headline;
+                document.getElementById('cms-hero-subheadline').textContent = c.hero.subheadline;
+                document.getElementById('cms-hero-stats').innerHTML = c.hero.stats.map((s, i) => `
+                    <div class="${i === 0 ? 'lg:pr-6' : i === c.hero.stats.length - 1 ? 'lg:pl-6' : 'lg:px-6'}">
+                        <div class="font-serif text-3xl font-semibold text-gold-300">${s.value}</div>
+                        <div class="text-xs uppercase tracking-[0.16em] text-slate-400 mt-1.5">${s.label}</div>
+                    </div>
+                `).join('');
+
+                // 3. Founder
+                document.getElementById('cms-founder-photo').src = c.founder.photo;
+                document.getElementById('cms-founder-caption-name').textContent = c.founder.name;
+                document.getElementById('cms-founder-caption-tag').textContent = c.founder.tag;
+                document.getElementById('cms-founder-tag').textContent = c.founder.tag;
+                document.getElementById('cms-founder-name').textContent = c.founder.name;
+                document.getElementById('cms-founder-quote').innerHTML = `&ldquo;${c.founder.quote}&rdquo;`;
+                document.getElementById('cms-founder-bio1').textContent = c.founder.bio_1;
+                document.getElementById('cms-founder-bio2').textContent = c.founder.bio_2;
+                document.getElementById('cms-founder-credentials').innerHTML = c.founder.credentials.map(cred => `
+                    <div class="bg-white p-5 rounded-xl hairline-gold hover:border-gold-400/70 shadow-sm hover:shadow-luxury transition-all">
+                        <h3 class="font-serif text-lg font-bold text-obsidian-900 mb-1">${cred.title}</h3>
+                        <p class="text-xs text-ink-500 leading-relaxed">${cred.desc}</p>
+                    </div>
+                `).join('');
+
+                // 4. Client Advisory Gateway
+                document.getElementById('cms-adv-tag').textContent = c.advisory.tag;
+                document.getElementById('cms-adv-title').textContent = c.advisory.title;
+                document.getElementById('cms-adv-subtitle').textContent = c.advisory.subtitle;
+                document.getElementById('cms-adv-corp-btn').textContent = c.advisory.corporate.btn_label;
+                document.getElementById('cms-adv-inst-btn').textContent = c.advisory.institutional.btn_label;
+                advisoryTracks = { corporate: c.advisory.corporate, institutional: c.advisory.institutional };
+                switchAdvisoryTrack('corporate');
+
+                // 5. Practice Areas
+                document.getElementById('cms-prac-tag').textContent = c.practices.tag;
+                document.getElementById('cms-prac-title').textContent = c.practices.title;
+                document.getElementById('cms-prac-subtitle').textContent = c.practices.subtitle;
+
+                const f = c.practices.flagship;
+                document.getElementById('cms-prac-flagship').innerHTML = `
+                    <div class="absolute top-0 right-0 w-64 h-64 bg-gold-400/10 rounded-full blur-3xl pointer-events-none"></div>
+                    <div class="relative">
+                        <div class="flex items-center justify-between gap-3 mb-6">
+                            <span class="text-[10px] font-semibold uppercase tracking-[0.24em] text-gold-300">${f.tag}</span>
+                            <span class="px-3 py-1 rounded-full bg-gold-400/15 text-gold-300 text-[11px] font-medium">${f.badge}</span>
+                        </div>
+                        <h3 class="font-serif text-3xl sm:text-4xl font-semibold text-white mb-4">${f.title}</h3>
+                        <p class="text-sm text-slate-300 leading-relaxed mb-7">${f.desc}</p>
+                        <div class="grid sm:grid-cols-2 gap-3.5 text-sm text-slate-200 mb-8">
+                            ${f.points.map(pt => `<div class="flex items-start gap-2.5"><span class="text-gold-400 mt-1">&bull;</span><span>${pt}</span></div>`).join('')}
+                        </div>
+                    </div>
+                    <div class="relative pt-5 border-t border-gold-400/20">
+                        <button onclick="openConsultModal('${f.title}')" class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-gold-300 hover:text-white transition-colors">
+                            <span>${f.cta}</span>
+                            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                        </button>
+                    </div>
+                `;
+
+                const m = c.practices.ip_matrix;
+                document.getElementById('cms-prac-matrix').innerHTML = `
+                    <div>
+                        <span class="text-[10px] font-semibold uppercase tracking-[0.24em] text-gold-600">${m.tag}</span>
+                        <h3 class="font-serif text-3xl font-semibold text-obsidian-900 mt-2 mb-6">${m.title}</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            ${m.pillars.map(p => `
+                                <div class="p-4 rounded-xl bg-ivory-100 hairline-gold">
+                                    <div class="text-gold-600 font-serif text-lg font-bold mb-1">${p.title}</div>
+                                    <p class="text-xs text-ink-500 leading-relaxed">${p.desc}</p>
+                                </div>
+                            `).join('')}
+                        </div>
+                    </div>
+                    <div class="pt-6 mt-6 border-t border-gold-400/20">
+                        <button onclick="openConsultModal('${m.title}')" class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-obsidian-900 hover:text-gold-600 transition-colors">
+                            <span>${m.cta}</span>
+                            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                        </button>
+                    </div>
+                `;
+
+                document.getElementById('cms-prac-cards').innerHTML = c.practices.cards.map(card => `
+                    <div class="bg-white rounded-2xl p-8 hairline-gold shadow-sm hover:shadow-luxury transition-all flex flex-col justify-between">
+                        <div>
+                            <span class="text-[10px] font-semibold uppercase tracking-[0.24em] text-gold-600">${card.tag}</span>
+                            <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-obsidian-900 mt-2 mb-3">${card.title}</h3>
+                            <p class="text-sm text-ink-500 leading-relaxed mb-6">${card.desc}</p>
+                            <ul class="space-y-2.5 text-sm text-ink-700 mb-8">
+                                ${card.points.map(pt => `<li class="flex items-start gap-2.5"><span class="text-gold-500 font-bold">&rsaquo;</span><span>${pt}</span></li>`).join('')}
+                            </ul>
+                        </div>
+                        <button onclick="openConsultModal('${card.title}')" class="w-full py-3 rounded-xl bg-ivory-100 hover:bg-obsidian-900 text-obsidian-900 hover:text-ivory-100 hairline-gold text-xs font-semibold uppercase tracking-[0.16em] transition-colors">${card.cta}</button>
+                    </div>
+                `).join('');
+
+                // 6. Engagements & Advantage
+                document.getElementById('cms-eng-tag').textContent = c.engagements.tag;
+                document.getElementById('cms-eng-title').textContent = c.engagements.title;
+                document.getElementById('cms-eng-items').innerHTML = c.engagements.items.map(e => `
+                    <div class="glass-obsidian rounded-2xl p-8 hover:border-gold-400/60 transition-colors">
+                        <div class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-300 mb-3">${e.tag}</div>
+                        <h3 class="font-serif text-2xl font-semibold text-white mb-3">${e.title}</h3>
+                        <p class="text-sm text-slate-300 leading-relaxed">${e.desc}</p>
+                    </div>
+                `).join('');
+
+                document.getElementById('cms-advg-tag').textContent = c.engagements.advantage_tag;
+                document.getElementById('cms-advg-title').textContent = c.engagements.advantage_title;
+                document.getElementById('cms-advg-items').innerHTML = c.engagements.advantages.map(a => `
+                    <div class="p-6 rounded-xl bg-obsidian-800/70 hairline-gold">
+                        <div class="text-gold-300 font-serif text-xl font-semibold mb-1.5">${a.title}</div>
+                        <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">${a.desc}</p>
+                    </div>
+                `).join('');
+
+                // 7. Contact
+                document.getElementById('cms-contact-tag').textContent = c.contact.tag;
+                document.getElementById('cms-contact-title').textContent = c.contact.title;
+                document.getElementById('cms-contact-subtitle').textContent = c.contact.subtitle;
+                document.getElementById('cms-office-label').textContent = c.contact.office_label;
+                document.getElementById('cms-office-address').textContent = c.contact.address;
+                document.getElementById('cms-email-1').textContent = c.contact.email_primary;
+                document.getElementById('cms-email-1').href = `mailto:${c.contact.email_primary}`;
+                document.getElementById('cms-email-2').textContent = c.contact.email_secondary;
+                document.getElementById('cms-email-2').href = `mailto:${c.contact.email_secondary}`;
+                document.getElementById('cms-phone').textContent = c.contact.phone;
+                document.getElementById('cms-phone').href = `tel:${c.contact.phone.replace(/\s+/g, '')}`;
+                document.getElementById('cms-whatsapp').href = `https://wa.me/${c.contact.whatsapp_number}`;
+                document.getElementById('cms-form-title').textContent = c.contact.form_title;
+                document.getElementById('cms-form-subtitle').textContent = c.contact.form_subtitle;
+
+                // 8. Footer
+                document.getElementById('cms-footer-about').textContent = c.footer.about;
+                document.getElementById('cms-footer-compliance').textContent = c.footer.compliance;
+                document.getElementById('cms-footer-location').textContent = c.footer.location;
+            } catch (err) {
+                console.error('Could not load content.json:', err);
+            }
+        }
+
+        function switchAdvisoryTrack(key) {
+            const data = advisoryTracks[key];
+            if (!data) return;
+            ['corporate', 'institutional'].forEach(t => {
+                document.getElementById(`track-btn-${t}`).setAttribute('aria-selected', t === key ? 'true' : 'false');
+            });
+            const panel = document.getElementById('advisory-track-panel');
+            panel.style.opacity = '0';
+            setTimeout(() => {
+                panel.innerHTML = `
+                    <div class="grid lg:grid-cols-12 gap-8 items-center">
+                        <div class="lg:col-span-5">
+                            <span class="text-[10px] font-semibold uppercase tracking-[0.22em] text-gold-600">${data.tag}</span>
+                            <h3 class="font-serif text-3xl font-semibold text-obsidian-900 mt-2 mb-3 leading-tight">${data.title}</h3>
+                            <p class="text-sm text-ink-500 leading-relaxed mb-6">${data.desc}</p>
+                            <button onclick="openConsultModal('${data.btn_label}')" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-obsidian-900 hover:bg-obsidian-800 text-ivory-100 text-xs font-semibold uppercase tracking-[0.16em] transition-colors">
+                                <span>Discuss This Track</span>
+                                <svg class="w-3.5 h-3.5 text-gold-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                            </button>
+                        </div>
+                        <div class="lg:col-span-7 bg-ivory-100 rounded-xl p-6 hairline-gold">
+                            <ul class="space-y-3.5">
+                                ${data.items.map(item => `
+                                    <li class="flex items-start gap-3 text-sm text-obsidian-900">
+                                        <span class="w-5 h-5 rounded-full bg-gold-400/20 text-gold-600 flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">&#10003;</span>
+                                        <span>${item}</span>
+                                    </li>
+                                `).join('')}
+                            </ul>
+                        </div>
+                    </div>
+                `;
+                panel.style.opacity = '1';
+            }, 140);
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            document.getElementById('year').textContent = new Date().getFullYear();
+            try {
+                if (!sessionStorage.getItem('24legal_bci_acknowledged')) {
+                    const gate = document.getElementById('bci-gate');
+                    gate.classList.remove('hidden');
+                    gate.classList.add('flex');
+                }
+            } catch (err) {}
+            loadSiteContent();
+            initScrollReveal();
+        });
+
+        function dismissBCIGate() {
+            const gate = document.getElementById('bci-gate');
+            gate.classList.add('hidden');
+            gate.classList.remove('flex');
+            try { sessionStorage.setItem('24legal_bci_acknowledged', 'true'); } catch (err) {}
+        }
+
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 30) navbar.classList.add('nav-scrolled');
+            else navbar.classList.remove('nav-scrolled');
+        });
+
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        function toggleMobileMenu() { mobileMenu.classList.toggle('hidden'); }
+        mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        const consultModal = document.getElementById('consult-modal');
+        function openConsultModal(topic = '') {
+            if (topic) document.getElementById('modal-topic').value = topic;
+            consultModal.classList.remove('hidden');
+            consultModal.classList.add('flex');
+        }
+        function closeConsultModal() {
+            consultModal.classList.add('hidden');
+            consultModal.classList.remove('flex');
+        }
+        consultModal.addEventListener('click', (e) => {
+            if (e.target === consultModal) closeConsultModal();
+        });
+
+        function showToast() {
+            const toast = document.getElementById('toast');
+            toast.classList.remove('hidden');
+            setTimeout(() => toast.classList.add('hidden'), 4500);
+        }
+
+        const WEB3FORMS_KEY = '4178ef82-9f1c-4a83-bdb4-bd84fed77338';
+
+        document.getElementById('contact-form').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            const err = document.getElementById('contact-error');
+            const btn = this.querySelector('button[type="submit"]');
+            const originalBtnText = btn.innerHTML;
+            const name = document.getElementById('c-name').value.trim();
+            const org = document.getElementById('c-org').value.trim();
+            const email = document.getElementById('c-email').value.trim();
+            const phone = document.getElementById('c-phone').value.trim();
+            const practice = document.getElementById('c-practice').value;
+            const summary = document.getElementById('c-summary').value.trim();
+
+            if (!name || !email || !phone || !summary) {
+                err.textContent = 'Please complete all required fields marked with *.';
+                err.classList.remove('hidden');
+                return;
+            }
+            err.classList.add('hidden');
+            btn.disabled = true;
+            btn.innerHTML = '<span>Sending Inquiry...</span>';
+
+            try {
+                const res = await fetch('https://api.web3forms.com/submit', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                    body: JSON.stringify({
+                        access_key: WEB3FORMS_KEY,
+                        subject: `New 24 Legal Inquiry: ${practice} (${name})`,
+                        from_name: '24 Legal Website',
+                        Name: name,
+                        Organization: org || 'Not provided',
+                        Email: email,
+                        Phone_WhatsApp: phone,
+                        Practice_Area: practice,
+                        Matter_Summary: summary
+                    })
+                });
+                const data = await res.json();
+                if (data.success) { this.reset(); showToast(); }
+                else { err.textContent = 'Could not send inquiry. Please email dishaa@24legal.in directly.'; err.classList.remove('hidden'); }
+            } catch (error) {
+                err.textContent = 'Network error. Please try again or reach out via WhatsApp.';
+                err.classList.remove('hidden');
+            } finally {
+                btn.disabled = false;
+                btn.innerHTML = originalBtnText;
+            }
+        });
+
+        document.getElementById('modal-form').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            const btn = this.querySelector('button[type="submit"]');
+            const originalBtnText = btn.textContent;
+            const inputs = this.querySelectorAll('input');
+            btn.disabled = true;
+            btn.textContent = 'Sending Request...';
+
+            try {
+                const res = await fetch('https://api.web3forms.com/submit', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                    body: JSON.stringify({
+                        access_key: WEB3FORMS_KEY,
+                        subject: `Consultation Request from ${inputs[0].value.trim()}`,
+                        from_name: '24 Legal Website (Quick Modal)',
+                        Name: inputs[0].value.trim(),
+                        Email: inputs[1].value.trim(),
+                        Phone_WhatsApp: inputs[2].value.trim(),
+                        Topic: inputs[3].value.trim() || 'General Consultation'
+                    })
+                });
+                const data = await res.json();
+                if (data.success) { this.reset(); closeConsultModal(); showToast(); }
+                else { alert('Could not send request. Please email dishaa@24legal.in directly.'); }
+            } catch (error) {
+                alert('Network error. Please try again or reach out via WhatsApp.');
+            } finally {
+                btn.disabled = false;
+                btn.textContent = originalBtnText;
+            }
+        });
+
+        function initScrollReveal() {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1 });
+            document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+        }
+    </script>
+</body>
+</html>
