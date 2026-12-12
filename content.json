@@ -1,37 +1,51 @@
 {
-  "bci": {
-    "title": "Bar Council of India Disclaimer",
-    "intro": "As per the rules of the Bar Council of India, advocates and law firms are not permitted to solicit work or advertise. By proceeding to access this website, you acknowledge and confirm that:",
-    "points": [
-      "There has been no advertisement, personal communication, solicitation, invitation, or inducement of any sort whatsoever from 24 Legal or any of its members.",
-      "You are seeking information about 24 Legal and Adv. Disha Vardhan of your own accord for informational purposes only.",
-      "The content on this website does not constitute legal advice or establish an advocate and client relationship."
-    ],
-    "button": "I Acknowledge & Enter"
-  },
   "hero": {
     "label": "Mumbai • Pan India Legal Counsel",
     "headline": "Precision Legal Counsel for the Era of IP, AI & Corporate Governance.",
     "subheadline": "24 Legal is a modern boutique law firm founded by Adv. Disha Vardhan, delivering agile, commercially astute legal protection across Intellectual Property, AI & Copyright Law, Corporate Advisory, POSH Governance, and Institutional Law.",
     "stats": [
-      { "value": "10+ Years", "label": "Specialized Legal Practice" },
-      { "value": "Ph.D. Scholar", "label": "AI & Copyright Law, Mumbai Univ." },
-      { "value": "Legal Advisor", "label": "SNDT Women's University, Mumbai" },
-      { "value": "External Member", "label": "Corporate POSH Committees" }
+      {
+        "value": "10+ Years",
+        "label": "Specialized Legal Practice"
+      },
+      {
+        "value": "Ph.D. Scholar",
+        "label": "AI & Copyright Law, Mumbai Univ."
+      },
+      {
+        "value": "Legal Advisor",
+        "label": "SNDT Women's University, Mumbai"
+      },
+      {
+        "value": "External Member",
+        "label": "Corporate POSH Committees"
+      }
     ]
   },
   "founder": {
     "tag": "Founder & Managing Counsel",
     "name": "Adv. Disha Vardhan",
-    "photo": "https://placehold.co/600x800/11192B/DFC080?text=Adv.+Disha+Vardhan%0AFounder+%26+Managing+Counsel",
+    "photo": "/images/fff.png",
     "quote": "Legal counsel should never slow down ambition; it should fortify it with clarity, foresight, and unwavering protection.",
-    "bio_1": "With over 10 years of distinguished legal experience, Adv. Disha Vardhan predominantly practices in Intellectual Property Rights (IPR), Commercial & Corporate Law, Service & Institutional Law, and Testamentary Law.",
+    "bio_1": "With over 11 years of distinguished legal experience, Adv. Disha Vardhan predominantly practices in Intellectual Property Rights (IPR), Commercial & Corporate Law, Service & Institutional Law, and Testamentary Law.",
     "bio_2": "Currently pursuing her Ph.D. in Artificial Intelligence & Copyright Law at the University of Mumbai, she positions 24 Legal at the vanguard of emerging AI governance, digital IP compliance, and next generation creative rights.",
     "credentials": [
-      { "title": "Predominant IPR Practice", "desc": "End to end Trademark, Copyright, Design, Patent & Digital IP portfolio strategy." },
-      { "title": "Ph.D. in AI & Copyright Law", "desc": "Doctoral researcher at the University of Mumbai advising on generative AI & copyright frameworks." },
-      { "title": "Institutional Legal Advisor", "desc": "Appointed Legal Advisor to SNDT Women's University, Mumbai & Visiting Faculty at K.C. Law College." },
-      { "title": "Corporate POSH Specialist", "desc": "Empaneled External Member on Internal Committees (POSH) for various leading corporates." }
+      {
+        "title": "Predominant IPR Practice",
+        "desc": "End to end Trademark, Copyright, Design, Patent & Digital IP portfolio strategy."
+      },
+      {
+        "title": "Ph.D. in AI & Copyright Law",
+        "desc": "Doctoral researcher at the University of Mumbai advising on generative AI & copyright frameworks."
+      },
+      {
+        "title": "Institutional Legal Advisor",
+        "desc": "Appointed Legal Advisor to SNDT Women's University, Mumbai & Visiting Faculty at K.C. Law College."
+      },
+      {
+        "title": "Corporate POSH Specialist",
+        "desc": "Empaneled External Member on Internal Committees (POSH) for various leading corporates."
+      }
     ]
   },
   "advisory": {
@@ -87,10 +101,22 @@
       "tag": "02 • IP Portfolio Matrix",
       "title": "Comprehensive IP Management",
       "pillars": [
-        { "title": "Trademark", "desc": "Securing brand names, logos, and distinctive commercial identities." },
-        { "title": "Copyright", "desc": "Safeguarding literary, software, artistic, and media creations." },
-        { "title": "Design", "desc": "Protecting the aesthetic form and industrial design of products." },
-        { "title": "Patents", "desc": "Strategic filings securing exclusive rights for technical inventions." }
+        {
+          "title": "Trademark",
+          "desc": "Securing brand names, logos, and distinctive commercial identities."
+        },
+        {
+          "title": "Copyright",
+          "desc": "Safeguarding literary, software, artistic, and media creations."
+        },
+        {
+          "title": "Design",
+          "desc": "Protecting the aesthetic form and industrial design of products."
+        },
+        {
+          "title": "Patents",
+          "desc": "Strategic filings securing exclusive rights for technical inventions."
+        }
       ],
       "cta": "Audit Your IP Portfolio"
     },
@@ -156,12 +182,30 @@
     "advantage_tag": "The 24 Legal Advantage",
     "advantage_title": "Why Clients Choose 24 Legal",
     "advantages": [
-      { "title": "Founder Led & Business Aware", "desc": "Direct partner level strategy grounded in deep commercial understanding." },
-      { "title": "Clear, Jargon Free Advice", "desc": "Lucid, actionable legal communication designed for decisive leadership." },
-      { "title": "Comprehensive Compliance", "desc": "Unified IP, corporate, POSH, and regulatory counsel under one roof." },
-      { "title": "Fast Turnaround", "desc": "Agile responsiveness backed by rigorous legal research and analysis." },
-      { "title": "Long Term Partnerships", "desc": "Building enduring advisory relationships that evolve with your growth." },
-      { "title": "Affordable & Scalable", "desc": "Transparent, right sized engagement models tailored to every stage." }
+      {
+        "title": "Founder Led & Business Aware",
+        "desc": "Direct partner level strategy grounded in deep commercial understanding."
+      },
+      {
+        "title": "Clear, Jargon Free Advice",
+        "desc": "Lucid, actionable legal communication designed for decisive leadership."
+      },
+      {
+        "title": "Comprehensive Compliance",
+        "desc": "Unified IP, corporate, POSH, and regulatory counsel under one roof."
+      },
+      {
+        "title": "Fast Turnaround",
+        "desc": "Agile responsiveness backed by rigorous legal research and analysis."
+      },
+      {
+        "title": "Long Term Partnerships",
+        "desc": "Building enduring advisory relationships that evolve with your growth."
+      },
+      {
+        "title": "Affordable & Scalable",
+        "desc": "Transparent, right sized engagement models tailored to every stage."
+      }
     ]
   },
   "contact": {
@@ -181,5 +225,15 @@
     "about": "Boutique law firm founded by Adv. Disha Vardhan in Mumbai, India, delivering precision counsel across IPR, AI & Copyright Law, POSH Governance, and Corporate Advisory.",
     "compliance": "In accordance with Bar Council of India rules, this website is strictly for informational purposes and does not constitute solicitation, advertisement, or legal advice.",
     "location": "Marine Lines East, Mumbai 400002 • 18.9438° N, 72.8238° E"
+  },
+  "bci": {
+    "title": "Bar Council of India Disclaimer",
+    "intro": "As per the rules of the Bar Council of India, advocates and law firms are not permitted to solicit work or advertise. By proceeding to access this website, you acknowledge and confirm that:",
+    "points": [
+      "There has been no advertisement, personal communication, solicitation, invitation, or inducement of any sort whatsoever from 24 Legal or any of its members.",
+      "You are seeking information about 24 Legal and Adv. Disha Vardhan of your own accord for informational purposes only.",
+      "The content on this website does not constitute legal advice or establish an advocate and client relationship."
+    ],
+    "button": "I Acknowledge & Enter"
   }
 }
