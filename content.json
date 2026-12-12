@@ -19,12 +19,16 @@
       {
         "value": "External Member",
         "label": "Corporate POSH Committees"
+      },
+      {
+        "value": "Faculty at K. C. Law college, Mumbai",
+        "label": "IPR"
       }
     ]
   },
   "founder": {
     "tag": "Founder & Managing Counsel",
-    "name": "Adv. Disha Vardhan",
+    "name": "Adv. Dishaa Vardhan",
     "photo": "/images/fff.png",
     "quote": "Legal counsel should never slow down ambition; it should fortify it with clarity, foresight, and unwavering protection.",
     "bio_1": "With over 11 years of distinguished legal experience, Adv. Disha Vardhan predominantly practices in Intellectual Property Rights (IPR), Commercial & Corporate Law, Service & Institutional Law, and Testamentary Law.",
